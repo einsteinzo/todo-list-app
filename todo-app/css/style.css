@@ -1,0 +1,252 @@
+/* ===========================
+   CSS RESET
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+/* ===========================
+   MAIN
+=========================== */
+
+main {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+/* ===========================
+   INPUT SECTION
+=========================== */
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.task-input button {
+    padding: 12px 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.task-input button:hover {
+    background-color: #1d4ed8;
+}
+
+/* ===========================
+   FILTER BUTTONS
+=========================== */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    padding: 10px 18px;
+    border: none;
+    cursor: pointer;
+    background-color: #d1d5db;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.filter-btn:hover {
+    background-color: #9ca3af;
+}
+
+.filter-btn.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* ===========================
+   TASK LIST
+=========================== */
+
+#taskList {
+    list-style: none;
+}
+
+/* ===========================
+   EACH TASK
+=========================== */
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ===========================
+   TASK TEXT
+=========================== */
+
+.task-text {
+    flex: 1;
+    margin-left: 10px;
+    font-size: 17px;
+}
+
+/* Completed Task */
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* ===========================
+   BUTTON GROUP
+=========================== */
+
+.task-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+/* ===========================
+   COMMON BUTTON STYLE
+=========================== */
+
+.edit-btn,
+.delete-btn {
+
+    border: none;
+
+    padding: 8px 12px;
+
+    cursor: pointer;
+
+    border-radius: 5px;
+
+    color: white;
+}
+
+/* Edit */
+
+.edit-btn {
+    background-color: orange;
+}
+
+.edit-btn:hover {
+    background-color: darkorange;
+}
+
+/* Delete */
+
+.delete-btn {
+    background-color: crimson;
+}
+
+.delete-btn:hover {
+    background-color: darkred;
+}
+
+/* Checkbox */
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #666;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media (max-width: 600px) {
+
+    .task-input {
+
+        flex-direction: column;
+
+    }
+
+    .filters {
+
+        flex-direction: column;
+
+    }
+
+    .task-item {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+    .task-buttons {
+
+        width: 100%;
+
+        justify-content: space-between;
+
+    }
+
+}
